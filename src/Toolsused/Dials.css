@@ -1,0 +1,35 @@
+.circular-chart {
+  width: 500px;
+  height: 500px;
+}
+
+.inner-circle {
+  fill: #11022A;
+  stroke:#aee1ff;
+  stroke-width: 2;
+  filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.3));
+}
+
+.icon-wrapper {
+  background: transparent !important;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sector-group {
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+/* Optional: make text crisp on SVG */
+text {
+  user-select: none;
+  pointer-events: none;
+}
+.sector-group:hover {
+  opacity: 0.8;
+}
+
