@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Tech-portfolio/static/css/main.3dd13b37.css",
+    "main.js": "/Tech-portfolio/static/js/main.71c78e85.js",
+    "static/js/453.ad7768ec.chunk.js": "/Tech-portfolio/static/js/453.ad7768ec.chunk.js",
+    "static/media/Background.jpg": "/Tech-portfolio/static/media/Background.27d1e8d021c05915fad9.jpg",
+    "index.html": "/Tech-portfolio/index.html",
+    "main.3dd13b37.css.map": "/Tech-portfolio/static/css/main.3dd13b37.css.map",
+    "main.71c78e85.js.map": "/Tech-portfolio/static/js/main.71c78e85.js.map",
+    "453.ad7768ec.chunk.js.map": "/Tech-portfolio/static/js/453.ad7768ec.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3dd13b37.css",
+    "static/js/main.71c78e85.js"
+  ]
+}
